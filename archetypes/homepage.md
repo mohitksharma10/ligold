@@ -1,12 +1,12 @@
 ---
-title: 'JDi4Earth'
+title: 'Ligold'
 menu:
   main:
     name: "Home"
     weight: 1
     identifier: "homepage"
 date: 2019-02-22
-description: 'Julia Differentiable Programming for Earth system modeling (JDi4Earth) is a project funded by NSF's Cyberinfrastructure for Sustained Scientific Innovation (CSSI) umbrella program''
+description: '7th Edition Seed Projects for Interdisciplinary Research (Fundação Santander, Portugal): “Ligold” (2026–2027, €20,000), a multidisciplinary UC project using lignin-based materials to recover gold from electronic waste.''
 header_transparent: true
 hero_background: "/home/charles-deluvio-Lks7vei-eAg-unsplash-2000.jpg"
 hero_blend_mode: "overlay"
