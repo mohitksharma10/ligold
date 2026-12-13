@@ -1,5 +1,5 @@
 baseURL = "https://mohitksharma10.github.io/ligold/"
-title = "Ligold3"
+title = "Ligold4"
 theme = "hugo-advance"
 paginate = 3
 enableGitInfo = false
