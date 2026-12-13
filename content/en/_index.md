@@ -1,7 +1,7 @@
 ---
 title: 'Home'
-date: 2019-02-22
-description: 'Welcome to Differentiable programming in Julia for Earth system modeling (DJ4Earth)'
+date: 2025-01-01
+description: 'Welcome to Ligold, a multidisciplinary UC project using lignin-based materials to recover gold from electronic waste.'
 header_transparent: true
 hero:
   background: "images/home/arctic-cut-1.jpg"
